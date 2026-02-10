@@ -45,6 +45,7 @@ function toggleComponent(component: DisplayComponent) {
             <div class="item"></div>
             <div class="item"></div>
             <div class="item"></div>
+            <div class="item"></div>
         </div>
     </div>
 </template>

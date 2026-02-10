@@ -34,29 +34,8 @@ function copyToClipboard(text) {
 
 //B-Day Timer:----------
 
-function timer() {
-    var year = new Date().getFullYear().toString();
 
-    if (new Date() > new Date("Sep 24, " + year)) {
-        var y = parseInt(year);
-        year = (++y).toString();
-    }
 
-    var countDownDate = new Date("Sep 24, " + year).getTime();
-    var nowInMs = new Date().getTime();
-
-    var distance = countDownDate - nowInMs;
-
-    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-    document.getElementById("timer").innerHTML = days + " : " + hours + " : "
-        + minutes + " : " + seconds;
-}
-
-setInterval(timer, 1000);
 
 
 //--------------------------

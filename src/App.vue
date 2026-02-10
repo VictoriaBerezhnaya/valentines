@@ -8,7 +8,6 @@ import Timer from '@/components/Timer.vue'
 </script>
 
 <template>
-  <Timer />
   
   <div class="h-screen flex flex-col">
     
@@ -21,6 +20,6 @@ import Timer from '@/components/Timer.vue'
 
 <style scoped>
 :global(body) {
-    @apply bg-gray-800
+    background-color: rgb(109 54 106);
 }
 </style>

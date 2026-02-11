@@ -4,7 +4,6 @@ import Header from '@/components/Header.vue'
 import Timer from '@/components/Timer.vue'
 
 
-
 </script>
 
 <template>

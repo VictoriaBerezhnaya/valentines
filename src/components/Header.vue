@@ -45,7 +45,7 @@ const currentView = computed(() => {
         class="nav-item heart-bg" 
         :class="{ 'active': currentPath === '/cool' }"
       >
-        coolStuffIMade
+        Любовь
       </span>
       
       <span 
@@ -153,5 +153,7 @@ const currentView = computed(() => {
 .active::after {
   @apply scale-x-100;
 }
-
+.nav-item {
+  font-family: 'CorrectionBrush', cursive, sans-serif;
+}
 </style>
